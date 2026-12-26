@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b3a1ff"><title>مذاكرتي</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="timer" class="glass"><button id="startBtn">▶ ابدأ المذاكرة</button><b id="clock">00:00:00</b><span id="status">متوقف</span><button id="camBtn">📷 الكاميرا: مقفولة</button><video id="cam" muted playsinline></video></div>
+<main id="view"></main>
+<aside id="video" class="glass" hidden>
+ <div class="row"><input id="yt" placeholder="الصق لينك يوتيوب أو قائمة تشغيل" dir="ltr"><button id="ytGo">تشغيل</button><button id="ytClose">✕</button></div>
+ <div id="ytBox"></div>
+</aside>
+<nav><button data-go="home">🏠<small>الرئيسية</small></button><button data-go="books">📚<small>دفاتري</small></button><button data-go="platforms">🌐<small>منصاتي</small></button><button data-go="ai">🤖<small>المنافس</small></button><button id="vidBtn">▶️<small>يوتيوب</small></button><button data-go="me">👤<small>حسابي</small></button></nav>
+<input type="file" id="file" accept="application/pdf" multiple hidden>
+<div id="toast" class="glass" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>
